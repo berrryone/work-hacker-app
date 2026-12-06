@@ -1,4 +1,4 @@
-# work
+![work](work-banner.svg)
 
 A small black window with green text. Notes, a to-do list and a session timer for reaper, on desktop.
 
@@ -8,7 +8,7 @@ One `.py` file.
 
 - **notes** - a plain text pad that saves itself
 - **todo** - a checklist. click the box to tick a task
-- **timer** - a session timer that can count only while REAPER is the active windoww
+- **timer** - a session timer that can count only while reaper is the active windoww
 
 I built it because I kept losing track of how long I spent in reaper bcz of my work, and I wanted a notepad that does not get in the way.
 
