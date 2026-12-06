@@ -105,8 +105,10 @@ When auto mode is on, time counts only while `reaper.exe` is the active window. 
 #### One hour sessions
 
 When the clock reaches 1:00:00, the session is saved automatically with `(1h)` added to its name. The clock then starts again from zero as the next session. long mix days are logged without any clicks.
-```powershell
-basiapozdrawiam```
+
+```text
+basiapozdrawiam
+```
 
 #### Session list
 
