@@ -134,10 +134,4 @@ Remove-Item -Recurse -Force $env:APPDATA\work
 
 ---
 
-## License
-
-idk
-
----
-
 by **berrryone**
