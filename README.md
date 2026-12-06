@@ -1,6 +1,6 @@
 # work
 
-A small black window with green text. Notes, a to-do list and a session timer for REAPER, on desktop.
+A small black window with green text. Notes, a to-do list and a session timer for reaper, on desktop.
 
 One `.py` file.
 
@@ -100,27 +100,27 @@ For a custom icon, point `IconLocation` to any `.ico` file.
 
 #### Auto mode
 
-When auto mode is on, time counts only while `reaper.exe` is the active window. Switch to a browser and the clock stops. The status line says `waiting for REAPER`.
-
-When auto mode is off, the clock runs as long as it is started.
+When auto mode is on, time counts only while `reaper.exe` is the active window. Switch to a browser and the clock stops. The status line says `waiting for REAPER`. When auto mode is off, the clock runs as long as it is started.
 
 #### One hour sessions
 
-When the clock reaches 1:00:00, the session is saved automatically with `(1h)` added to its name. The clock then starts again from zero as the next session. Long mix days are logged without any clicks.
+When the clock reaches 1:00:00, the session is saved automatically with `(1h)` added to its name. The clock then starts again from zero as the next session. long mix days are logged without any clicks.
+```powershell
+basiapozdrawiam```
 
 #### Session list
 
-The list at the bottom shows the last 10 sessions, newest first
+The list at the botom shows the last 10 sessions (newest first)
 
 ---
 
-## Where your data lives
+## Where your data lives??????
 
 ```text
 %APPDATA%\work\notes.json
 ```
 
-The file holds your notes, todos, timer state, saved sessions, and the window position and size. Copy it to another PC or back it up like any other file.
+The json file holds your notes, todos, timer state, saved sessions, and the window position and size. Copy it to another PC or back it up like any other file.
 
 ---
 
@@ -134,4 +134,4 @@ Remove-Item -Recurse -Force $env:APPDATA\work
 
 ---
 
-by **berrryone**
+app by **berrryone**
