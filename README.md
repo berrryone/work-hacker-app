@@ -10,6 +10,9 @@ One `.py` file.
 - **todo** - a checklist. click the box to tick a task
 - **timer** - a session timer that can count only while reaper is the active windoww
 
+<img width="361" height="481" alt="2026-12-06 05_15_34-Window" src="https://github.com/user-attachments/assets/653ff1e4-671d-4a19-a7db-668bf738dc3c" />
+
+
 I built it because I kept losing track of how long I spent in reaper bcz of my work, and I wanted a notepad that does not get in the way.
 
 
