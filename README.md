@@ -12,7 +12,7 @@ One `.py` file.
 
 I built it because I kept losing track of how long I spent in reaper bcz of my work, and I wanted a notepad that does not get in the way.
 
----
+
 
 ## Installation
 
@@ -95,8 +95,6 @@ $s.Save()
 
 For a custom icon, point `IconLocation` to any `.ico` file.
 
----
-
 
 #### Auto mode
 
@@ -114,8 +112,6 @@ basiapozdrawiam
 
 The list at the botom shows the last 10 sessions (newest first)
 
----
-
 ## Where your data lives??????
 
 ```text
@@ -124,8 +120,6 @@ The list at the botom shows the last 10 sessions (newest first)
 
 The json file holds your notes, todos, timer state, saved sessions, and the window position and size. Copy it to another PC or back it up like any other file.
 
----
-
 ## Uninstall
 
 ```powershell
@@ -133,7 +127,5 @@ pyw C:\work\work.py --uninstall
 Remove-Item -Recurse -Force C:\work
 Remove-Item -Recurse -Force $env:APPDATA\work
 ```
-
----
 
 app by **berrryone**
