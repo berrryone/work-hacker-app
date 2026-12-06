@@ -96,7 +96,9 @@ $s.WorkingDirectory = "C:\work"
 $s.Save()
 ```
 
-For a custom icon, point `IconLocation` to any `.ico` file.
+For a custom icon, point `IconLocation` to any `.ico` file (ja mam kotka)
+
+<img width="935" height="561" alt="2026-12-06 05_15_15-" src="https://github.com/user-attachments/assets/b5984e78-fde2-448e-b9e7-3fe7b52f4e6f" />
 
 
 #### Auto mode
@@ -132,3 +134,4 @@ Remove-Item -Recurse -Force $env:APPDATA\work
 ```
 
 app by **berrryone**
+info - kod był czyszczony i ustruktyryzowany przez straszne narzędzie zwane ejaj bo jakbym zostawiła jak jest nikt by nie wiedział co sie dzieje :) - adhd (masakra)
