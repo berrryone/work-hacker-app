@@ -4,10 +4,6 @@ A small black window with green text. Notes, a to-do list and a session timer fo
 
 No installer, no account, no cloud. One `.py` file.
 
----
-
-## What it is
-
 `work` has three tabs:
 
 - **notes** - a plain text pad that saves itself
