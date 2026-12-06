@@ -2,7 +2,7 @@
 
 A small black window with green text. Notes, a to-do list and a session timer for REAPER, on desktop.
 
-No installer, no account, no cloud. One `.py` file.
+One `.py` file.
 
 `work` has three tabs:
 
