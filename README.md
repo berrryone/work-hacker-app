@@ -97,9 +97,6 @@ For a custom icon, point `IconLocation` to any `.ico` file.
 
 ---
 
-## Usage
-
-close the window with the `x` in the top right corner. Your data is saved when you close it.
 
 #### Auto mode
 
@@ -114,10 +111,6 @@ When the clock reaches 1:00:00, the session is saved automatically with `(1h)` a
 #### Session list
 
 The list at the bottom shows the last 10 sessions, newest first
-
-### Moving and resizing
-
-Drag the window by the top bar. Resize it with the small grip in the bottom right corner. Position and size are saved.
 
 ---
 
